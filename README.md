@@ -83,6 +83,8 @@ c.close()
 ```
 
 ## Output
-![alt text](OutputScreenshot.png)
+<img width="1576" height="428" alt="OutputScreenshot" src="https://github.com/user-attachments/assets/e9171a68-4893-4546-a396-919773a04d91" />
+
+
 ## Result
 Thus Execution of Network commands Performed 
